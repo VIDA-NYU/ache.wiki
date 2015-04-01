@@ -18,4 +18,8 @@ We are welcome user to report any issue related to ACHE. Here is a guidline to u
 
 What is the format for crawled data?
 ---------------------------------------------
-In default setting, `ache` stores crawled in html format without metadata information. You can chose to store data in CBOR format in the [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/target_storage/target_storage.cfg#L38). We are going to support dumping data directly to ElasticSearch, stay tuned!
+In default setting, `ache` stores crawled in html format without metadata information. You can chose to store data in [CBOR](cbor.io) format in the [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/target_storage/target_storage.cfg#L38). We are going to support dumping data directly to ElasticSearch, stay tuned!
+
+How can I save irrelevant pages?
+--------------------------------------------
+This is not a default setting so you need to turn this feature on in the [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/target_storage/target_storage.cfg#L14).
