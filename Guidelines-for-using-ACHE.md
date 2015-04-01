@@ -55,13 +55,13 @@ you start ACHE, by default, four Crawler processes are created. A priori, you ca
 
 You can check that your crawler is running by checking the created logs under the directory log. You can do this by running:
 
-   $tail -f log/<log_file>
+    $tail -f log/<log_file>
 
 where <log_file> can be crawler.log, link_storage.log, or target_storage.log. You are going to see some exceptions written in these logs, but as long as they keep being written, and you can see the total number of 
 crawled pages increasing (TOTAL_PAGES), ACHE is working fine. If you notice that the crawler stopped running, and that crawler.log indicates that the clients are not running anymore, you just need to restart them 
 by running
 
-   $./script/run_client.sh config/sample_config
+    $./script/run_client.sh config/sample_config
 
 as many times as you want (each time generates a new client). We suggest running the above command 4 times. After a few seconds, if everything runs fine, you will notice that your logs will start to be written again, 
 indicating that you are back to crawling data.
