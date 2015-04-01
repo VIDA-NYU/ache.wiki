@@ -11,7 +11,7 @@ Start `ache`:
 
      $ache startCrawl output config/sample_config config/sample.seeds config/sample_model libs/langdetect-03-03-2014.jar
 
-Run 'ache' without Conda
+Run `ache` without Conda
 ------------------------------------------------
 Clone 'ache':
 
