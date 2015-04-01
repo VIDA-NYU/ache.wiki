@@ -1,4 +1,4 @@
-= Guidelines for using the ACHE crawler =
+#Guidelines for using the ACHE crawler
 
 ACHE is a focused Web crawler that can be customized to search for pages the belong to a given topic or have a given property.
 Details about ACHE can be found at: http://vgc.poly.edu/~juliana/pub/ache-www2007.pdf.
