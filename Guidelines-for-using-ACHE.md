@@ -28,7 +28,7 @@ The model consists of two files: pageclassifier.model and pageclassifier.feature
 With ACHE you can build yet another classifier with which your crawler only follows relevant links. Its name is Link Classifier, but we will not get into its details here. If you want to use it, send us an email and we will gladly help 
 you out!
 
-== Running ACHE ==
+##Running ACHE
 
 Now that you have compiled ACHE and created a model to it, it is finally time to run it! Right now ACHE is a bit resource-consuming, so make sure you are running it on a machine with enough RAM and free disk storage.
 
@@ -69,7 +69,7 @@ indicating that you are back to crawling data.
 While your crawler is running, there is yet other status file that can help you visualize and monitor its status: data/data_monitor. Check it out to see how your crawler is performing! You can figure out whether your model is 
 leading to the crawling of enough pages or not, etc.
 
-== Stopping ACHE ==
+## Stopping ACHE
 
 When you have collected enough DATA with ACHE, you can stop it by running:
 
