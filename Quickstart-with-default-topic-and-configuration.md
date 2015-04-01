@@ -13,7 +13,7 @@ Start `ache`:
 
 Run `ache` without Conda
 ------------------------------------------------
-Clone 'ache':
+Clone `ache`:
 
      $git clone git@github.com:ViDA-NYU/ache.git
 
