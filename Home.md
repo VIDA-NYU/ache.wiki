@@ -1,1 +1,3 @@
-Welcome to the ache wiki!
+Welcome to the ACHE wiki!
+
+* [FAQs](https://github.com/ViDA-NYU/ache/wiki/FAQs)
