@@ -23,4 +23,4 @@ Compile `ache`:
 
 Start `ache`:
 
-     $./build/install/bin/ache startCrawl output config/sample_config config/sample.seeds config/sample_model libs/langdetect-03-03-2014.jar
+     $./build/install/ache/bin/ache startCrawl output config/sample_config config/sample.seeds config/sample_model libs/langdetect-03-03-2014.jar
