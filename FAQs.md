@@ -18,7 +18,7 @@ The crawler will exits when the number of visited pages reaches 9M in default se
 
 Where to report bug?
 ---------------------------------------------
-We are welcome user to report any issue related to ACHE. Here is a guidline to use Github's tracker - Issues: https://guides.github.com/features/issues/
+We welcome user feedback. Please submit any suggestions or bug reports using the Github tracker (https://github.com/ViDA-NYU/ache/issues)
 
 What is the format for crawled data?
 ---------------------------------------------
