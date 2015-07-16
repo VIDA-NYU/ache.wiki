@@ -4,7 +4,7 @@ Integration with ElasticSearch is being developed as a new type of Target Storag
 
 ### Index, types, and fields
 
-Currently, ACHE creates an index named "achecrawler", and indexes documents two ElasticSearch types:
+Currently, ACHE indexes documents into two ElasticSearch types:
 - `target`, for pages classified as on-topic by the page classifier
 - `negative`, for pages classified as off-topic by the page classifier
 
