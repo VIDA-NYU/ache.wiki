@@ -66,15 +66,4 @@ by running
 as many times as you want (each time generates a new client). We suggest running the above command 4 times. After a few seconds, if everything runs fine, you will notice that your logs will start to be written again, 
 indicating that you are back to crawling data.
 
-While your crawler is running, there is yet other status file that can help you visualize and monitor its status: data/data_monitor. Check it out to see how your crawler is performing! You can figure out whether your model is 
-leading to the crawling of enough pages or not, etc.
-
-## Stopping ACHE
-
-When you have collected enough DATA with ACHE, you can stop it by running:
-
-    $./script/stop_crawler.sh
-
-This will kill all of ACHE's clients and its two servers -- TargetStorage and LinkStorage. After stopping ACHE, you can analyze the data that was crawled and, in case parts of it are off-topic, you can use part of the crawled data to 
-recalibrate your positive and negative examples. Afterwards, you can create a better tuned model and fire another crawler. The process of crawling data on a certain topic tends to be iterative, as we tend to not know at first the main 
-characteristics of the topic we are interested in.
+While your crawler is running, there is yet other status file that can help you visualize and monitor its status: data/data_monitor. Check it out to see how your crawler is performing! You can figure out whether your model is leading to the crawling of enough pages or not, etc.
