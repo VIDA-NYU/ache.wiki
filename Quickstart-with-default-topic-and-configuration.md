@@ -1,4 +1,4 @@
-Install `ache` with Conda
+Run `ache` with Conda
 ---------------------------------------------
 
 You can download `ache` from Binstar [2] with Conda [3] by running:
@@ -9,7 +9,7 @@ You can download `ache` from Binstar [2] with Conda [3] by running:
 
 Start `ache`:
 
-     $ache startCrawl output config/sample_config config/sample.seeds config/sample_model libs/langdetect-03-03-2014.jar
+     $./build/install/ache/bin/ache startCrawl -c config/sample_config -s config/sample.seeds -m config/sample_model -o output
 
 Run `ache` without Conda
 ------------------------------------------------
@@ -23,4 +23,4 @@ Compile `ache`:
 
 Start `ache`:
 
-     $./build/install/ache/bin/ache startCrawl output config/sample_config config/sample.seeds config/sample_model libs/langdetect-03-03-2014.jar
+     $./build/install/ache/bin/ache startCrawl -c config/sample_config -s config/sample.seeds -m config/sample_model -o output
