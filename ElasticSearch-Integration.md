@@ -21,11 +21,15 @@ Currently, these two types use the same schema, which has the following fields:
 
 
 ### Configuration
-To use ElasticSearch, you need to add the following lines in the configuration file `target_storage.cfg`:
+To use ElasticSearch, you need to enable the following lines in the configuration file `ache.yml`:
 
-    DATA_FORMAT ELASTICSEARCH
-    ELASTICSEARCH_HOST localhost
-    ELASTICSEARCH_PORT 9300
+
+```yaml
+target_storage.data_format.type: ELASTICSEARCH
+target_storage.data_format.elasticsearch.host: localhost
+target_storage.data_format.elasticsearch.port: 9300
+target_storage.data_format.elasticsearch.cluster_name: elasticsearch
+```
 
 PS: ELASTICSEARCH_PORT should point to the transport client port (which defaults to 9300), not the JSON API port. 
 
