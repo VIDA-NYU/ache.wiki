@@ -31,7 +31,7 @@ target_storage.data_format.elasticsearch.port: 9300
 target_storage.data_format.elasticsearch.cluster_name: elasticsearch
 ```
 
-PS: ELASTICSEARCH_PORT should point to the transport client port (which defaults to 9300), not the JSON API port. 
+PS: `target_storage.data_format.elasticsearch.port` should point to the transport client port (which defaults to 9300), not the JSON API port. 
 
 
 ### Running ACHE using ElasticSearch storage
