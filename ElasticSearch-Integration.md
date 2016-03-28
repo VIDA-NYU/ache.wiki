@@ -1,6 +1,6 @@
 ### Introduction
 
-Integration with ElasticSearch is being developed as a new type of Target Storage (i.e, ACHE stores crawled pages in ElasticSearch indexes instead of storing in disk).
+Integration with ElasticSearch was developed as a new type of ACHE's TargetStorage (i.e, ACHE stores crawled pages in ElasticSearch indexes instead of storing on file system).
 
 ### Index, types, and fields
 
