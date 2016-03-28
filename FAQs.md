@@ -28,9 +28,9 @@ How can I save irrelevant pages?
 --------------------------------------------
 This is not a default setting so you need to turn this feature on by changing value of SAVE_NEGATIVE_PAGES key in in the [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/target_storage/target_storage.cfg).
 
-Does `ache` crawl webpages in other languages rather than English?
+Does ACHE crawl webpages in other languages rather than English?
 -----------------------------------------------
-No. Any page not in English is considered as irrelevant.
+Yes. ACHE does language detection and tries to crawl only pages with content in English. You can enable or disable language detection on the configuration file `ache.yml` by changing the key `target_storage.english_language_detection_enabled`.
 
 Is there any limit on number of crawled webpages per website?
 -----------------------------------------------
