@@ -1,6 +1,6 @@
 What is inside the data output directory?
 -----------------------------------------------
-The default data format contains the following folders:
+By default ACHE creates the following output folders:
 - `data_target` contains relevant pages.
 - `data_negative` contains irrelevant pages. In default setting, the crawler does not save the irrelevant pages.
 - `data_monitor` contains current status of the crawler.
