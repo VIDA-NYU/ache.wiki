@@ -12,7 +12,7 @@ Unless you stop it, the crawler exists when the number of visited pages exceeds 
 
 How could I limit the number of visited pages?
 -----------------------------------------------
-The crawler will exits when the number of visited pages reaches 9M in default setting. You can modify it by changing VISITED_PAGE_LIMIT key in [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/target_storage/target_storage.cfg)
+The crawler will exits when the number of visited pages reaches the default setting. You can modify it by changing `target_storage.visited_page_limit` key in [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/ache.yml)
 
 Where to report bug?
 ---------------------------------------------
