@@ -12,11 +12,7 @@ Unless you stop it, the crawler exists when the number of visited pages exceeds 
 
 How could I limit the number of visited pages?
 -----------------------------------------------
-The crawler will exits when the number of visited pages reaches the default setting. You can modify it by changing `target_storage.visited_page_limit` key in [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/ache.yml)
-
-Where to report bug?
----------------------------------------------
-We welcome user feedback. Please submit any suggestions or bug reports using the Github tracker (https://github.com/ViDA-NYU/ache/issues)
+The crawler will exits when the number of visited pages reaches the default setting. You can modify it by changing `target_storage.visited_page_limit` key in [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/ache.yml).
 
 What is the format for crawled data?
 ---------------------------------------------
@@ -32,4 +28,8 @@ Yes. ACHE does language detection and tries to crawl only pages with content in 
 
 Is there any limit on number of crawled webpages per website?
 -----------------------------------------------
-Yes, we limit this number so that the crawler will not be trapped by particular domains. The default is 100, however you can change it in [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/link_storage/link_storage.cfg) with MAX_PAGES_PER_DOMAIN key.
+Yes, we limit this number so that the crawler will not be trapped by particular domains. The default is 100, however you can change it in [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/ache.yml) with `link_storage.max_pages_per_domain` key.
+
+Where to report bug?
+---------------------------------------------
+We welcome user feedback. Please submit any suggestions or bug reports using the Github issue tracker (https://github.com/ViDA-NYU/ache/issues)
