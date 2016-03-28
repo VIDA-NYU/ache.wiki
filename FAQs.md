@@ -20,11 +20,11 @@ We welcome user feedback. Please submit any suggestions or bug reports using the
 
 What is the format for crawled data?
 ---------------------------------------------
-In default setting, the crawler stores crawled in html format without metadata information. You can chose to store data in [CBOR](cbor.io) format by changing value of DATA_FORMAT key in the [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/target_storage/target_storage.cfg) - . We are going to support dumping data directly to ElasticSearch, stay tuned!
+In default setting, the crawler stores crawled in html format without metadata information. You can chose to store data in other data formats as described in the [README](https://github.com/ViDA-NYU/ache/blob/master/README.md) by changing value of `target_storage.data_format.type` key in the [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/ache.yml). Indexing web pages directly into ElasticSearch is available too. Check out the ELASTICSEARCH data format.
 
 How can I save irrelevant pages?
 --------------------------------------------
-This is not a default setting so you need to turn this feature on by changing value of SAVE_NEGATIVE_PAGES key in in the [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/target_storage/target_storage.cfg).
+This is not a default setting so you need to turn this feature on by changing value of `target_storage.store_negative_pages` key in in the [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/ache.yml).
 
 Does ACHE crawl webpages in other languages rather than English?
 -----------------------------------------------
