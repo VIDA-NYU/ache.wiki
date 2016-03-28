@@ -1,12 +1,10 @@
 What is inside the data output directory?
 -----------------------------------------------
-`data_target` contains relevant pages.
-
-`data_negative` contains irrelevant pages. In default setting, the crawler does not save the irrelevant pages.
-
-`data_monitor` contains current status of the crawler.
-
-`data_url` and `data_backlinks` are where persistent storages keep information of frontier and crawled graph.
+The default data format contains the following folders:
+- `data_target` contains relevant pages.
+- `data_negative` contains irrelevant pages. In default setting, the crawler does not save the irrelevant pages.
+- `data_monitor` contains current status of the crawler.
+- `data_url` and `data_backlinks` are where the persistent storages keep data of the frontier and the crawled graph.
 
 When to stop the crawler?
 ----------------------------------------------
