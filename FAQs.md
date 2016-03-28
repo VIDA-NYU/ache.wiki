@@ -28,7 +28,7 @@ Yes. ACHE does language detection and tries to crawl only pages with content in 
 
 Is there any limit on number of crawled webpages per website?
 -----------------------------------------------
-Yes, we limit this number so that the crawler will not be trapped by particular domains. The default is 100, however you can change it in [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/ache.yml) with `link_storage.max_pages_per_domain` key.
+Yes, we limit this number so that the crawler will not be trapped by particular domains. The default is 100, however you can change it on the [configuration file](https://github.com/ViDA-NYU/ache/blob/master/config/sample_config/ache.yml) using the key `link_storage.max_pages_per_domain`.
 
 Where to report bug?
 ---------------------------------------------
