@@ -1,5 +1,5 @@
 > ---
-> DISCLAIMER:
+> ATENTION:
 > THIS PAGE CONTAINS OUT-OF-DATE INFORMATION!
 > Please refer to the documentation available at http://ache.readthedocs.io/en/latest/
 >
